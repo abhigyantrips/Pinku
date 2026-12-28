@@ -1,8 +1,8 @@
-# WinkWink
+# Pinku
 
 A minimal, 100% open-source, offline Android app for flashing images to TNEPD / LaiTuShow NFC e-ink keychains — styled as a classic **Windows 95** utility using [`flutter95`](https://pub.dev/packages/flutter95).
 
-Read [STORY.md](STORY.md) for why WinkWink was created and how the proprietary companion app was reverse-engineered, and [PROTOCOL.md](PROTOCOL.md) for the wire-protocol reference.
+Read [STORY.md](STORY.md) for why Pinku was created and how the proprietary companion app was reverse-engineered, and [PROTOCOL.md](PROTOCOL.md) for the wire-protocol reference.
 
 ## Highlights
 
